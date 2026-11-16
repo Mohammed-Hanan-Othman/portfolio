@@ -19,9 +19,9 @@ import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 
 // SEO text — shown in browser tabs, Google results, and link previews.
-const title = "Jason McCarthy — Data Scientist & Analyst";
+const title = "Mohammed-Hanan Othman — Data Scientist & Analyst";
 const description =
-  "Jason McCarthy is a Data Scientist and Analyst building end-to-end data solutions — from cleaning and modeling to visualization, storytelling, and reliable pipelines.";
+  "Mohammed-Hanan Othman is a Data Scientist and Analyst building end-to-end data solutions — from cleaning and modeling to visualization, storytelling, and reliable pipelines.";
 
 export const Route = createFileRoute("/")({
   // Page-specific <head> tags (merged with the global ones in __root.tsx).
@@ -44,9 +44,9 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Person",
-          name: "Jason McCarthy",
+          name: "Mohammed-Hanan Othman",
           jobTitle: "Data Scientist & Analyst",
-          email: "mailto:jasonmccarthy@gmail.com",
+          email: "mailto:mohananothman@gmail.com",
           description,
         }),
       },
