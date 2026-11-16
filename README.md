@@ -53,23 +53,49 @@ bun run lint       # Check code style
 
 ---
 
-## Deploying to Netlify (free)
+## Deploying to Vercel
 
-The repo includes a ready-made `netlify.toml`, so deployment takes a minute:
+The project is configured for Vercel, including server-rendered pages and
+static assets. Local development still uses the commands above.
 
-1. Push this project to a GitHub/GitLab repository.
-2. Go to [app.netlify.com](https://app.netlify.com) → **Add new site** → **Import an existing project**.
-3. Pick the repository. Netlify auto-detects the settings from `netlify.toml`
-   (build command `bun install && bun run build`, publish directory `.output/public`).
-4. Click **Deploy**. Every push to the main branch redeploys automatically.
+1. Upload the source to a GitHub, GitLab, or Bitbucket repository (do not
+   upload `node_modules`, `.vercel`, or generated build output).
+2. In [Vercel](https://vercel.com), select **Add New → Project** and import
+   that repository.
+3. Use **Other** as the Framework Preset, and leave the Root Directory at
+   the repository root. Leave Output Directory unset; do not set it to `dist`.
+4. Select **22.x** as the Node.js version in the project settings.
+5. Click **Deploy**. Vercel reads the installation and build commands from
+   `vercel.json`. Future pushes to the production branch deploy automatically.
 
-### Deploying with the Netlify CLI instead
+### What the deployment configuration does
+
+- `vercel.json` runs `bun install --frozen-lockfile` and `bun run build`.
+- `vite.config.ts` selects Nitro's `vercel` preset, which generates
+  `.vercel/output` with Vercel's routing, static assets, and SSR function.
+- No catch-all rewrite to `index.html` is needed: server rendering and
+  `/sitemap.xml` use the generated routing.
+- No private keys or additional services are required for the current portfolio.
+
+### Deploying from your computer instead
+
+From the project root, with Node.js 22 and Bun installed:
 
 ```bash
-npm install -g netlify-cli
-netlify login
-netlify deploy --prod
+bun install
+bunx vercel login
+bunx vercel
+# Deploy to the production URL after checking the preview deployment:
+bunx vercel --prod
 ```
+
+The CLI links this folder to your Vercel project and uploads the source;
+Vercel builds it using the same configuration. Add `.vercel/` to your own
+repository's `.gitignore` before committing CLI-generated files.
+
+Vercel Hobby is intended for personal, non-commercial use. Check your
+assignment's requirements and Vercel's current terms before using this
+deployment for paid consulting or business activity.
 
 ---
 
