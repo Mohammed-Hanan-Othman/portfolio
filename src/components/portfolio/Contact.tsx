@@ -10,9 +10,7 @@ export function Contact() {
   return (
     <section id="contact" className="bg-secondary/40 px-6 py-28">
       <div className="mx-auto max-w-3xl text-center">
-        <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">
-          Contact
-        </p>
+        <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">Contact</p>
         {/* Call-to-action headline from the content file */}
         <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
           {profile.contactCta}
@@ -28,7 +26,7 @@ export function Contact() {
             className="inline-flex items-center gap-2 rounded-md bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
             <Mail className="h-4 w-4" />
-            {profile.email}
+            {"Leave a message"}
             <ArrowRight className="h-4 w-4" />
           </a>
         </div>

@@ -62,7 +62,7 @@ export function Projects() {
                 <Github className="h-4 w-4" />
                 Code
               </a>
-              <a
+              {/* <a
                 href={p.demo}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -70,7 +70,7 @@ export function Projects() {
               >
                 <ExternalLink className="h-4 w-4" />
                 Live demo
-              </a>
+              </a> */}
             </div>
           </article>
         ))}
