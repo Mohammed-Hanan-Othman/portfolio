@@ -25,8 +25,9 @@ export function Footer() {
             {profile.email}
           </a>
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} {profile.name}. All rights reserved.
+            © {new Date().getFullYear()} {profile.name}.
           </p>
+          <p className="text-xs text-muted-foreground">All rights reserved.</p>
         </div>
       </div>
     </footer>
