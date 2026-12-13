@@ -85,14 +85,14 @@ export const projects: Project[] = [
     demo: "https://example.com/",
   },
   {
-    title: "Demand Forecasting Pipeline",
-    problem: "Inventory was consistently over- or under-stocked due to manual forecasting.",
+    title: "Revenue Prediction using Time Series Analysis",
+    problem: "Revenue and products demand needed to be forecasted to aid inventory planning.",
     solution:
-      "Developed a time-series forecasting model and scheduled pipeline to predict weekly demand.",
-    impact: "Reduced stockouts by 31% and excess inventory holding costs by 18%.",
-    stack: ["Python", "Pandas", "Prophet", "Airflow"],
-    github: "https://github.com/",
-    demo: "https://example.com/",
+      "Developed and evaluated time-series forecasting models and APIs to predict revenue and product quantities.",
+    impact: "Improved inventory planning and forecasting.",
+    stack: ["Python", "Pandas", "LightGBM", "FastAPI", "ARIMA"],
+    github: "https://github.com/Mohammed-Hanan-Othman/time-series-forecasting",
+    demo: "I will add demo and then share the link here",
   },
   {
     title: "Sentiment Analysis of Product Reviews",
