@@ -4,7 +4,7 @@ import { certifications } from "@/lib/portfolio-data";
 
 export function Certifications() {
   return (
-    <Section id="certifications" eyebrow="Certifications" title="Credentials & education" muted>
+    <Section id="certifications" eyebrow="Certifications" title="Credentials & Education" muted>
       <div className="grid gap-6 sm:grid-cols-2">
         {certifications.map((c) => (
           <div
