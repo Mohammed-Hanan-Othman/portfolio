@@ -75,9 +75,11 @@ export const projects: Project[] = [
   {
     title: "Real-Estate Price Prediction",
     problem:
-      "Household prices needed to be accurately predicted to aid purchasing and investment decisions.",
-    solution: "Built regression models using location and home features to estimate prices.",
-    impact: "Prediction accuracy improved by 46%.",
+      "Buyers and investors needed reliable property price estimates to make informed purchasing and investment decisions.",
+    solution:
+      "Developed and evaluated machine learning regression models using property characteristics and location-based features to predict real estate prices.",
+    impact:
+      "Achieved a 46% reduction in prediction error, delivering more reliable property valuations to support informed purchasing and investment decisions.",
     stack: ["Python", "Pandas", "scikit-learn"],
     github: "https://github.com/Mohammed-Hanan-Othman/house-price-prediction",
     demo: "Sadly, no demo for this side",
@@ -87,7 +89,7 @@ export const projects: Project[] = [
 export const certifications = [
   {
     title: "BSc Computer Science",
-    issuer: "University",
+    issuer: "KNUST",
   },
   {
     title: "Applied Data Science",
