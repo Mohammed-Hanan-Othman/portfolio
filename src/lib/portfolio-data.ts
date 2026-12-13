@@ -64,18 +64,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Customer Churn Prediction Engine",
+    title: "Retail Sales Analytics",
     problem:
-      "A subscription business was losing revenue to churn without knowing which customers were at risk.",
+      "A retail business needed to understand customer behaviour patterns, product trends and identify opportunities for revenue growth.",
     solution:
-      "Built a gradient-boosted classification model on behavioural and billing data, surfaced via a scoring pipeline.",
-    impact: "Identified 82% of churners a month early, enabling targeted retention campaigns.",
-    stack: ["Python", "Pandas", "scikit-learn", "SQL"],
-    github: "https://github.com/",
-    demo: "https://example.com/",
+      "Analyzed data and uncovered trends in products, shipping impact, customer demographics and revenue growth.",
+    impact:
+      "Identified 67% revenue loss resulting from poor product conditions and shipping delays.",
+    stack: ["Python", "Pandas", "Power BI"],
+    github: "https://github.com/Mohammed-Hanan-Othman/ecommerce-sales-analysis",
+    demo: "Did not create a demo for this. If I do, I'd be sure to add the link to it",
   },
-
-  // A complete data analytics project exploring product sales trends, customer behavior, and key KPIs in an e-commerce business. Includes EDA, business insights, and dashboard
   {
     title: "Retail Sales Analytics Dashboard",
     problem: "Leadership lacked a single source of truth for store performance across regions.",
