@@ -1,8 +1,3 @@
-// ============================================================
-// ABOUT — intro paragraph on the left, three highlight cards
-// on the right. The paragraph text comes from the content file;
-// the highlight cards are defined directly below.
-// ============================================================
 import { Section } from "./Section";
 import { profile } from "@/lib/portfolio-data";
 

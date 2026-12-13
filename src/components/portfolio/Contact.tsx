@@ -1,8 +1,3 @@
-// ============================================================
-// CONTACT — final section with the call-to-action headline and
-// a button that opens the visitor's email app addressed to
-// Jason. Email + headline come from src/lib/portfolio-data.ts.
-// ============================================================
 import { Mail, ArrowRight } from "lucide-react";
 import { profile } from "@/lib/portfolio-data";
 

@@ -1,20 +1,10 @@
-// ============================================================
-// CERTIFICATIONS — grid of credential cards, each with an
-// award icon, title, and issuer. Entries come from
-// src/lib/portfolio-data.ts.
-// ============================================================
 import { Award } from "lucide-react";
 import { Section } from "./Section";
 import { certifications } from "@/lib/portfolio-data";
 
 export function Certifications() {
   return (
-    <Section
-      id="certifications"
-      eyebrow="Certifications"
-      title="Credentials & education"
-      muted
-    >
+    <Section id="certifications" eyebrow="Certifications" title="Credentials & education" muted>
       <div className="grid gap-6 sm:grid-cols-2">
         {certifications.map((c) => (
           <div

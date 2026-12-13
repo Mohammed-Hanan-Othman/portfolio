@@ -1,8 +1,3 @@
-// ============================================================
-// FOOTER — bottom bar with name/role on the left and email +
-// copyright on the right. Values come from
-// src/lib/portfolio-data.ts; the year is generated automatically.
-// ============================================================
 import { Mail } from "lucide-react";
 import { profile } from "@/lib/portfolio-data";
 
