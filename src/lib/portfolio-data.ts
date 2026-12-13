@@ -26,6 +26,7 @@ export const profile = {
 // CORE SKILLS — the "Core" pill group in the Skills section.
 // ------------------------------------------------------------
 export const coreSkills = [
+  "Data Modeling",
   "Data Visualization",
   "Data Storytelling",
   "Data Cleaning",
@@ -73,6 +74,8 @@ export const projects: Project[] = [
     github: "https://github.com/",
     demo: "https://example.com/",
   },
+
+  // A complete data analytics project exploring product sales trends, customer behavior, and key KPIs in an e-commerce business. Includes EDA, business insights, and dashboard
   {
     title: "Retail Sales Analytics Dashboard",
     problem: "Leadership lacked a single source of truth for store performance across regions.",
