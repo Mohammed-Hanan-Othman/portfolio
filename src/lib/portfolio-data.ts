@@ -5,8 +5,8 @@ export const profile = {
   tagline:
     "I combine analytics and data science expertise with backend engineering to build complete, end-to-end data solutions and pipelines.",
   intro:
-    "I'm a data professional focused on turning raw, messy data into clear decisions. From cleaning and modeling to visualization and storytelling, I deliver insights that move the needle — backed by the engineering knowledge to ship reliable data pipelines.",
-  contactCta: "Let's discuss how data can drive better decisions.",
+    "I'm a data professional focused on turning raw, messy data into clear decisions. From cleaning and modeling to visualization and storytelling, I deliver insights that create direction, backed by the engineering knowledge to ship reliable data pipelines.",
+  contactCta: "Have a data challenge? Let's turn insights into impact.",
 } as const;
 
 export const coreSkills = [
