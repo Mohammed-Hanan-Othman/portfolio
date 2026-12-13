@@ -1,9 +1,3 @@
-// ============================================================
-// RESUME BANNER — a wide card between Certifications and
-// Contact with a "Download resume" button.
-// The button serves public/resume.pdf — replace that file
-// with the real resume (keep the same file name).
-// ============================================================
 import { Download } from "lucide-react";
 
 export function Resume() {

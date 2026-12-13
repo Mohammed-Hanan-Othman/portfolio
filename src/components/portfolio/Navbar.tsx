@@ -1,10 +1,3 @@
-// ============================================================
-// NAVBAR — fixed top navigation bar.
-// - Left: name (links back to the top)
-// - Center (desktop): section links that smooth-scroll down
-// - Right: dark/light theme toggle + mobile hamburger menu
-// Gains a blurred background once the visitor scrolls.
-// ============================================================
 import { useEffect, useState } from "react";
 import { Moon, Sun, Menu, X } from "lucide-react";
 import { useTheme } from "@/hooks/use-theme";

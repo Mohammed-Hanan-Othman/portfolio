@@ -1,10 +1,3 @@
-// ============================================================
-// SECTION — shared layout wrapper used by most page sections.
-// Renders the small uppercase eyebrow label, the section title,
-// an optional description, and the section content below.
-// Set `muted` to give the section a soft tinted background
-// (used to visually alternate sections down the page).
-// ============================================================
 import type { ReactNode } from "react";
 
 type SectionProps = {

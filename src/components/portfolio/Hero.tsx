@@ -40,7 +40,7 @@ export function Hero() {
             View my work
             <ArrowRight className="h-4 w-4" />
           </a>
-          {/* Serves public/resume.pdf — replace that file with the real resume */}
+          {/* Serves public/resume.pdf*/}
           <a
             href="/resume.pdf"
             download

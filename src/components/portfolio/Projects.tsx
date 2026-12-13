@@ -1,8 +1,3 @@
-// ============================================================
-// PROJECTS — the Featured Projects grid. Each entry from the
-// content file renders as a card with Problem / Solution /
-// Impact, technology tags, and Code + Live demo links.
-// ============================================================
 import { Github, ExternalLink } from "lucide-react";
 import { Section } from "./Section";
 import { projects } from "@/lib/portfolio-data";
@@ -62,7 +57,9 @@ export function Projects() {
                 <Github className="h-4 w-4" />
                 Code
               </a>
-              {/* <a
+              {/* 
+              Links to demos.. This will later be updated when demos are made available for my projects
+              <a
                 href={p.demo}
                 target="_blank"
                 rel="noopener noreferrer"
