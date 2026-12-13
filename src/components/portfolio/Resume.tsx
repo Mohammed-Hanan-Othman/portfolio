@@ -15,9 +15,9 @@ export function Resume() {
               skills.
             </p>
           </div>
-          {/* Right: download button (serves public/resume.pdf) */}
+          {/* Right: download button (serves resume file in public/) */}
           <a
-            href="/resume.pdf"
+            href="/Mohammed-Hanan_Othman_resume.pdf"
             download
             className="inline-flex shrink-0 items-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >

@@ -40,9 +40,9 @@ export function Hero() {
             View my work
             <ArrowRight className="h-4 w-4" />
           </a>
-          {/* Serves public/resume.pdf*/}
+          {/* Serves resume in the /public folder*/}
           <a
-            href="/resume.pdf"
+            href="/Mohammed-Hanan_Othman_resume.pdf"
             download
             className="inline-flex items-center gap-2 rounded-md border border-border px-6 py-3 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
